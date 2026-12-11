@@ -57,6 +57,7 @@ Click the "Deploy" button to clone this repo, create a new Vercel project, setup
 
 - [Node.js](https://nodejs.org/) 20 or later
 - A MongoDB connection string (from [MongoDB Atlas](https://www.mongodb.com/atlas/database) or a local MongoDB instance)
+    * Or [create an Atlas Ephemeral Cluster](https://www.mongodb.com/docs/atlas/tutorial/create-ephemeral-cluster/), a temporary Atlas Free cluster that you can claim within 7 days to convert into a standard Free cluster.
 
 ### Installation
 
